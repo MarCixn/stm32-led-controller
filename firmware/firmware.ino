@@ -1,21 +1,21 @@
 // STM32 Blue Pill - LED Control via USB CDC Serial
 // Sterowanie dioda PC13 przez USB Serial
-// Kompatybilne z Android USB Serial
 
 #define LED_PIN PC13
 
 void setup() {
-    Serial.begin(115200);
-
     pinMode(LED_PIN, OUTPUT);
-    digitalWrite(LED_PIN, HIGH); // LED OFF (active low)
 
-    // Czekaj na polaczenie USB
-    while (!Serial) {
-        delay(10);
+    // Migniecie na starcie - potwierdzenie ze firmware dziala
+    for (int i = 0; i < 3; i++) {
+        digitalWrite(LED_PIN, LOW);  // ON
+        delay(100);
+        digitalWrite(LED_PIN, HIGH); // OFF
+        delay(100);
     }
 
-    Serial.println("STM32_LED_READY");
+    Serial.begin(115200);
+    // NIE czekamy na Serial - moze blokowac!
 }
 
 void loop() {
@@ -55,7 +55,6 @@ void loop() {
 
             case 'p':
             case 'P':
-                // Ping
                 Serial.println("PONG");
                 break;
 
