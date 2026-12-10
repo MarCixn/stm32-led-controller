@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- STM32 USB CDC -->
+    <usb-device vendor-id="1155" product-id="22336" />
+    <!-- STM32 Generic -->
+    <usb-device vendor-id="1155" />
+    <!-- Maple/LeafLabs -->
+    <usb-device vendor-id="7855" />
+</resources>

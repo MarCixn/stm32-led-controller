@@ -1,0 +1,20 @@
+# Tools (downloaded automatically)
+tools/xpack-openocd/
+tools/arduino-cli/
+tools/*.zip
+
+# Firmware build
+firmware/build/
+
+# Android
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/*.iml
+android/app/*.iml
+
+# OS
+.DS_Store
+Thumbs.db

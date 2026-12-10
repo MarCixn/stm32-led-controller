@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STM32 LED</string>
+    <string name="connect">Polacz</string>
+    <string name="disconnect">Rozlacz</string>
+    <string name="led_on">ON</string>
+    <string name="led_off">OFF</string>
+    <string name="status_disconnected">Rozlaczony</string>
+    <string name="status_connected">Polaczony</string>
+    <string name="status_connecting">Laczenie...</string>
+</resources>
